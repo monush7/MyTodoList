@@ -1,8 +1,6 @@
 <img width="350" height="245" alt="{015642A7-5E30-49C2-9D7C-12B9D22159B3}" src="https://github.com/user-attachments/assets/fc42f91e-be72-419f-b479-c61d79293eb6" /># 📝 MyTodoList App
 
-MyTodoList is a simple and user-friendly mobile application built using **Flutter** (or your framework, if different – update this line).  
-It helps users manage daily tasks with an easy interface to **add, update, and delete tasks**.
-
+MyTodoList is a simple, lightweight, and open-source Android application that helps users manage their daily tasks and to-dos efficiently. - Add, edit, and delete tasks - Mark tasks as completed - Clean and intuitive interface - Fully open-source and available for F-Droid Licensed under [MIT License] (or whichever license you choose).
 ---
 
 ## 🚀 Features
